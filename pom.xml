@@ -359,9 +359,9 @@
 
 	<distributionManagement>
 	    <repository>
-          <id>github-maven-pkg</id>
-          <name>gihub package repository</name>
-          <url>https://maven.pkg.github.com/randomnoun/yaml-combine-maven-plugin</url>
+          <id>releases</id>
+          <name>randomnoun releases</name>
+          <url>http://nexus2.dev.randomnoun/nexus/content/repositories/releases/</url>
         </repository>
 	    <snapshotRepository>
 	        <id>snapshots</id>
