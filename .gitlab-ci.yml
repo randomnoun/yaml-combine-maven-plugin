@@ -1,0 +1,9 @@
+# GitLab CI for yaml-combine-maven-plugin
+
+include:
+  - project: 'randomnoun/randomnoun-gitlab-ci-template'
+    ref: main
+    file: '/java/.gitlab-ci-template.yml'
+
+variables:
+  PUBLISH_SITE: "true"
